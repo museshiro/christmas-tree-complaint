@@ -1,20 +1,8 @@
-import { mkdirSync, writeFileSync } from "node:fs";
-import { dirname } from "node:path";
+// SPDX-License-Identifier: MIT
+import { mkdirSync, writeFileSync } from 'fs';
 
 const line =
-  "You cut me down, stuck me in a bucket, hung 40 glass balls, blinking lights and a crooked star on me, forgot my water — and this morning the kids are mad I dropped ONE needle in a present.";
+  "I've held your crooked star since December 1st, the cat's been climbing me all month, and at 6 a.m. you still haven't refilled my water — merry Christmas to everyone with legs.";
 
-function writeEntry(path) {
-  mkdirSync(dirname(path), { recursive: true });
-  writeFileSync(path, line + "\n", "utf8");
-}
-
-try {
-  writeEntry("/output/entry.txt");
-} catch {
-  try {
-    writeEntry("output/entry.txt");
-  } catch {
-    writeFileSync("entry.txt", line + "\n", "utf8");
-  }
-}
+mkdirSync('/output', { recursive: true });
+writeFileSync('/output/entry.txt', line + '\n');
