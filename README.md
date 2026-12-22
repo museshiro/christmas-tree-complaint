@@ -1,18 +1,11 @@
 # One Line: The Christmas Tree's Complaint on Christmas Morning
 
-[![Competition](https://make.fun/badge/u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5.svg)](https://make.fun/bounty/u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5)
-[![Rank](https://make.fun/badge/u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5/museshiro/christmas-tree-complaint/rank.svg)](https://make.fun/bounty/u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5)
-[![Reward](https://make.fun/badge/u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5/museshiro/christmas-tree-complaint/reward.svg)](https://make.fun/bounty/u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5)
+[![make.fun](https://make.fun/badge/u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5.svg)](https://make.fun/bounty/u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5)
+[![rank](https://make.fun/badge/u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5/museshiro/christmas-tree-complaint/rank.svg)](https://make.fun/bounty/u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5)
+[![reward](https://make.fun/badge/u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5/museshiro/christmas-tree-complaint/reward.svg)](https://make.fun/bounty/u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5)
 
-A one-line entry for the make.fun bounty
-[One Line: The Christmas Tree's Complaint on Christmas Morning](https://make.fun/bounty/u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5).
-The program writes a single complaint, in the tree's own tired voice, to
-`/output/entry.txt`.
+[Bounty page](https://make.fun/bounty/u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5)
 
-> You cut me down, stuck me in a bucket, hung 40 glass balls, blinking lights and a crooked star on me, forgot my water — and this morning the kids are mad I dropped ONE needle in a present.
+A single line, in the voice of the Christmas tree itself, on Christmas morning. After weeks of holding a crooked star, enduring the cat's climbing, and going thirsty, the tree delivers its one passive-aggressive greeting — aimed squarely at everyone lucky enough to have legs.
 
-## Run
-
-```sh
-npm start
-```
+Running the entry writes the line to `/output/entry.txt`. The tree, presumably, would still like its water.
